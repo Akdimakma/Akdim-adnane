@@ -7,7 +7,7 @@
     <title>ADNANE AKDIM | Cyber Hub</title>
 
     <link rel="manifest" href="manifest.json">
-    <meta name="theme-color" content="#dc2626">
+    <meta name="theme-color" content="#030805">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="ADNANE AKDIM">
@@ -31,10 +31,11 @@
             --cyber-red: #ef4444;
             --cyber-amber: #f59e0b;
             --cyber-bg: #030805;
+            --card-glass: rgba(12, 12, 18, 0.6);
         }
 
         body {
-            background: radial-gradient(circle at center, rgba(30, 10, 15, 0.4), rgba(5, 5, 8, 0.95)), 
+            background: radial-gradient(circle at center, rgba(30, 10, 15, 0.45), rgba(5, 5, 8, 0.96)), 
                         url('dragon.jpg') no-repeat center center fixed;
             background-size: cover;
             color: #ffffff;
@@ -236,7 +237,7 @@
         }
 
         .page-front {
-            background: rgba(12, 12, 18, 0.55);
+            background: var(--card-glass);
             backdrop-filter: blur(20px);
             -webkit-backdrop-filter: blur(20px);
             border: 1px solid rgba(239, 68, 68, 0.3);
